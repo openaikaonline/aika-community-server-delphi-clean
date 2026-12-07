@@ -1,0 +1,2 @@
+AikaServer.rsm filter=lfs diff=lfs merge=lfs -text
+Data/Dialog.bin filter=lfs diff=lfs merge=lfs -text
